@@ -3,7 +3,7 @@
 
 package:
   name: r-bayesrel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e87e12bea90c636d0308715d5097c364564f30cb938812d5700d6c193a2bd03d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
